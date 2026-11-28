@@ -881,7 +881,6 @@
     "veniceai",
     "guildgaragegroup",
     "540",
-    "shapercapital",
     "acilearning",
     "tekmetric",
     "akuity",
@@ -1253,7 +1252,6 @@
     "upshop",
     "staffbase",
     "inkind",
-    "pressable",
     "sparxlearning",
     "hungryroot",
     "startree",
@@ -1458,7 +1456,6 @@
     "guidewheel",
     "akunacapital",
     "enformion",
-    "arbitalhealth",
     "tavily",
     "glooko",
     "bitpanda",
@@ -1707,7 +1704,8 @@
     "unbounce",
     "mettel",
     "billtrust",
-    "shiphawk"
+    "shiphawk",
+    "pixability"
   ],
   "lever": [
     "binance",
@@ -3885,7 +3883,10 @@
     "ashby/epistemix",
     "ashby/axiom",
     "greenhouse/phiture",
-    "ashby/featherlessai"
+    "ashby/featherlessai",
+    "greenhouse/shapercapital",
+    "greenhouse/pressable",
+    "greenhouse/arbitalhealth"
   ],
   "recruitee": [
     "medmehealth",
