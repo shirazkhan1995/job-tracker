@@ -1707,7 +1707,8 @@
     "shiphawk",
     "pixability",
     "blueskytelepsych",
-    "postpartumsupportinternational"
+    "postpartumsupportinternational",
+    "block"
   ],
   "lever": [
     "binance",
@@ -3271,7 +3272,8 @@
     "qualtrics",
     "litmushiring",
     "limble",
-    "project-q"
+    "project-q",
+    "sellfire"
   ],
   "invalid": [
     "greenhouse/redpandadata",
