@@ -1,15 +1,19 @@
 # Job Tracker Report — 2026-11-30
 
 > Filter: (playwright OR puppeteer OR cypress OR webdriverio OR webdriver.io OR wdio) AND (javascript OR typescript) · remote only · all open postings
-> Scanned: 135976 jobs from 4978 sources (4973 ATS boards polled, 91 newly discovered)
+> Scanned: 136148 jobs from 4969 sources (4964 ATS boards polled, 50 newly discovered)
 
-## 💼 New remote matches (0)
+## 💼 New remote matches (1)
 
-_No new matches today._
+### QA Automatizador — Inetum
+- **Posted:** 2026-11-30 · **Location:** Peru · **Source:** himalayas
+- **Matched:** playwright, javascript, typescript
+- **Link:** https://himalayas.app/companies/inetum/jobs/qa-automatizador?utm_source=api
 
-## ⚠️ Source errors (107 total)
+## ⚠️ Source errors (115 total)
 
-- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 28 boards (e.g. 7digital, 2050partners, 383project); will retry next run
-- workable: HTTP 429 — 39 boards (e.g. acusensus-australia, acusensus-australia, acusensus-australia); will retry next run
-- greenhouse: HTTP 429 — 36 boards (e.g. shipmonk, logos, finyard); will retry next run
+- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 28 boards (e.g. 7digital, 383project, 2050partners); will retry next run
+- workable: HTTP 429 — 39 boards (e.g. acusensus-australia, acusensus-australia, acusensus-new-zealand); will retry next run
+- greenhouse: HTTP 429 — 43 boards (e.g. blusharkdigital, livecareer, nisc); will retry next run
+- lever/doola: HTTP 500
 - recruitee: HTTP 403 — 4 boards (e.g. epicdata, tensquaregames, airsave); will retry next run
