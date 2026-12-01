@@ -50,7 +50,6 @@
     "avride",
     "protillionbiosciences",
     "lithic",
-    "xai",
     "buildkite",
     "emergentlabsinc",
     "tailscale",
@@ -515,7 +514,6 @@
     "zocdoc",
     "calendly",
     "simplisafe",
-    "sagent",
     "thinkacademyus",
     "natera",
     "broadwayventures",
@@ -1036,7 +1034,6 @@
     "bestpass",
     "webstacks",
     "levio",
-    "route06",
     "newsrevenuehub",
     "moonlite",
     "salaryfinance",
@@ -1779,7 +1776,6 @@
     "smartcuts",
     "gridware",
     "tractian",
-    "getzuma",
     "strongcompute",
     "nango",
     "prosper",
@@ -1998,7 +1994,6 @@
     "shieldai",
     "raya",
     "upguard",
-    "williamsburglearning",
     "wepclinical",
     "soum",
     "applydigital",
@@ -2462,11 +2457,11 @@
     "elty",
     "aethoshotels",
     "truelogicsoftware",
-    "alloy"
+    "alloy",
+    "jobtwine"
   ],
   "ashby": [
     "clerk",
-    "cursor",
     "deel",
     "docker",
     "elevenlabs",
@@ -3116,7 +3111,6 @@
     "relay",
     "hook",
     "turnkey",
-    "graphite",
     "novo",
     "sisense",
     "plasma",
@@ -3287,7 +3281,8 @@
     "exa",
     "playlab",
     "fin",
-    "affinity"
+    "affinity",
+    "cybernut"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3925,7 +3920,15 @@
     "lever/crossing-minds",
     "lever/buildingswell",
     "ashby/domu",
-    "ashby/revstone"
+    "ashby/revstone",
+    "greenhouse/xai",
+    "greenhouse/sagent",
+    "greenhouse/route06",
+    "lever/getzuma",
+    "lever/williamsburglearning",
+    "ashby/cursor",
+    "ashby/graphite",
+    "recruitee/ccgroupcareers"
   ],
   "recruitee": [
     "medmehealth",
@@ -5318,7 +5321,6 @@
     "careyn",
     "causalens",
     "cce",
-    "ccgroupcareers",
     "centumtns",
     "centumts",
     "change",
