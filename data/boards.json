@@ -462,7 +462,6 @@
     "cybermediatechnologies",
     "striveworks",
     "mark43",
-    "abnormalsecurity",
     "datagrail",
     "nimblegravity",
     "bigid",
@@ -1473,7 +1472,6 @@
     "patch",
     "bayasystems",
     "futurhealth",
-    "onenergy",
     "scoutmotors",
     "redwoodmaterials",
     "konovo",
@@ -1721,7 +1719,9 @@
     "vmlenterprisesolutions",
     "amps",
     "harpergroup",
-    "venturewell"
+    "venturewell",
+    "pluribusdigital",
+    "solarwinds"
   ],
   "lever": [
     "binance",
@@ -2458,7 +2458,8 @@
     "truelogicsoftware",
     "alloy",
     "jobtwine",
-    "cx2"
+    "cx2",
+    "surglogs"
   ],
   "ashby": [
     "clerk",
@@ -3253,7 +3254,6 @@
     "bond-studio-ai",
     "liftoff",
     "nextlinklabs",
-    "apadcode",
     "seconddinner",
     "bonfireanalytics",
     "wayflyer",
@@ -3279,7 +3279,10 @@
     "playlab",
     "fin",
     "affinity",
-    "cybernut"
+    "cybernut",
+    "handshake",
+    "jump",
+    "terra"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3933,7 +3936,10 @@
     "ashby/prowork",
     "greenhouse/apolloio",
     "ashby/seekeasy",
-    "ashby/limble"
+    "ashby/limble",
+    "greenhouse/abnormalsecurity",
+    "greenhouse/onenergy",
+    "ashby/apadcode"
   ],
   "recruitee": [
     "medmehealth",
