@@ -76,7 +76,6 @@
     "lattice",
     "astranis",
     "billiontoone",
-    "apolloio",
     "legalist",
     "scaleai",
     "aon3d",
@@ -1721,7 +1720,8 @@
     "catonetworks",
     "vmlenterprisesolutions",
     "amps",
-    "harpergroup"
+    "harpergroup",
+    "venturewell"
   ],
   "lever": [
     "binance",
@@ -2952,7 +2952,6 @@
     "clera",
     "lavendo",
     "terac",
-    "seekeasy",
     "teya",
     "valerie-group",
     "matter-health",
@@ -3266,7 +3265,6 @@
     "owl",
     "qualtrics",
     "litmushiring",
-    "limble",
     "project-q",
     "sellfire",
     "render",
@@ -3932,7 +3930,10 @@
     "greenhouse/udemy",
     "lever/patsnap",
     "ashby/infera",
-    "ashby/prowork"
+    "ashby/prowork",
+    "greenhouse/apolloio",
+    "ashby/seekeasy",
+    "ashby/limble"
   ],
   "recruitee": [
     "medmehealth",
