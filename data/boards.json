@@ -2785,7 +2785,6 @@
     "hyperbound",
     "yumaai",
     "casca",
-    "airgoods",
     "subsets",
     "electricair",
     "terminal",
@@ -3286,7 +3285,8 @@
     "cybernut",
     "handshake",
     "jump",
-    "terra"
+    "terra",
+    "nara"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3944,7 +3944,8 @@
     "greenhouse/abnormalsecurity",
     "greenhouse/onenergy",
     "ashby/apadcode",
-    "greenhouse/stok"
+    "greenhouse/stok",
+    "ashby/airgoods"
   ],
   "recruitee": [
     "medmehealth",
@@ -5387,7 +5388,9 @@
     "ticketswap",
     "ans",
     "gemiva",
-    "1daysooner"
+    "1daysooner",
+    "informed",
+    "greenpeaceinternational"
   ],
   "smartrecruiters": [
     "clerky",
