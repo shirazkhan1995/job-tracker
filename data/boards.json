@@ -1724,7 +1724,9 @@
     "lettrlabs",
     "handshake",
     "thekrazycouponlady",
-    "zevia"
+    "zevia",
+    "tinfoil",
+    "lifted"
   ],
   "lever": [
     "binance",
@@ -3286,7 +3288,12 @@
     "handshake",
     "jump",
     "terra",
-    "nara"
+    "nara",
+    "frontier",
+    "cosmic-robotics",
+    "praxisrobotics",
+    "context",
+    "trading212"
   ],
   "invalid": [
     "greenhouse/redpandadata",
