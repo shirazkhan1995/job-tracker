@@ -184,7 +184,6 @@
     "novoed",
     "olsson",
     "solera",
-    "cribl",
     "nutrafol",
     "66degrees",
     "engine",
@@ -1339,7 +1338,6 @@
     "avetta",
     "datapao",
     "vuori",
-    "safariai",
     "elementbiosciences",
     "googlefiber",
     "nadiacare",
@@ -1663,7 +1661,6 @@
     "amiralearning",
     "outside",
     "southernpovertylawcenter",
-    "avam",
     "pdi",
     "electraaero",
     "caliber",
@@ -1675,7 +1672,6 @@
     "qualtrics",
     "onapsis",
     "farmsanctuary",
-    "innovecs",
     "terrabis",
     "appomni",
     "copilotiq",
@@ -1727,7 +1723,9 @@
     "zevia",
     "tinfoil",
     "lifted",
-    "aypapower"
+    "aypapower",
+    "hanwhadatacenters",
+    "tide"
   ],
   "lever": [
     "binance",
@@ -2864,7 +2862,6 @@
     "ctgt",
     "abundant",
     "capy",
-    "ryvn",
     "apolink",
     "bild-ai",
     "flowtel",
@@ -3295,7 +3292,8 @@
     "cosmic-robotics",
     "praxisrobotics",
     "context",
-    "trading212"
+    "trading212",
+    "foundry-for-good"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3954,7 +3952,12 @@
     "greenhouse/onenergy",
     "ashby/apadcode",
     "greenhouse/stok",
-    "ashby/airgoods"
+    "ashby/airgoods",
+    "greenhouse/cribl",
+    "greenhouse/safariai",
+    "greenhouse/avam",
+    "greenhouse/innovecs",
+    "ashby/ryvn"
   ],
   "recruitee": [
     "medmehealth",
