@@ -2857,7 +2857,6 @@
     "simple-ai",
     "dataleap",
     "usul",
-    "conductor",
     "telli",
     "ctgt",
     "abundant",
@@ -3957,7 +3956,8 @@
     "greenhouse/safariai",
     "greenhouse/avam",
     "greenhouse/innovecs",
-    "ashby/ryvn"
+    "ashby/ryvn",
+    "ashby/conductor"
   ],
   "recruitee": [
     "medmehealth",
