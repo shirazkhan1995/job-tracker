@@ -500,7 +500,7 @@
     "salary": "",
     "postedAt": 1783310650234,
     "firstSeenAt": "2026-07-13T20:22:16.820Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -2288,7 +2288,7 @@
     "salary": "",
     "postedAt": 1767877128000,
     "firstSeenAt": "2026-07-14T10:40:32.477Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -4007,7 +4007,7 @@
     "salary": "",
     "postedAt": 1782226296318,
     "firstSeenAt": "2026-07-22T13:02:48.826Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -4139,7 +4139,7 @@
     "salary": "",
     "postedAt": 1784910756460,
     "firstSeenAt": "2026-07-24T19:03:14.763Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -4178,7 +4178,7 @@
     "salary": "",
     "postedAt": 1781191392000,
     "firstSeenAt": "2026-07-25T01:09:14.571Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -4432,7 +4432,7 @@
     "salary": "",
     "postedAt": 1770632370000,
     "firstSeenAt": "2026-07-29T01:01:23.781Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -4871,7 +4871,7 @@
     "salary": "",
     "postedAt": 1794933884289,
     "firstSeenAt": "2026-08-05T01:00:52.975Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -5577,8 +5577,8 @@
     "postedAt": 1785873277000,
     "firstSeenAt": "2026-08-25T06:04:12.114Z",
     "lastSeenAt": "2026-12-09T07:57:09.225Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "keeper security|software development engineer in test (sdet), vault": {
     "key": "keeper security|software development engineer in test (sdet), vault",
@@ -6540,8 +6540,8 @@
     "key": "akko|senior software developer in test (sdet)",
     "title": "Senior Software Developer in Test (SDET)  ",
     "company": "AKKO",
-    "url": "https://job-boards.greenhouse.io/akko/jobs/4607748005",
-    "location": "Bengalura, India; Remote",
+    "url": "https://job-boards.greenhouse.io/akko/jobs/4607753005",
+    "location": "Pune, India; Remote",
     "source": "greenhouse:akko",
     "matched": [
       "playwright",
@@ -6551,9 +6551,9 @@
       "typescript"
     ],
     "salary": "",
-    "postedAt": 1757540180000,
+    "postedAt": 1757540181000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -6574,7 +6574,7 @@
     "salary": "",
     "postedAt": 1760543210000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -6956,7 +6956,7 @@
     "salary": "",
     "postedAt": 1775490479000,
     "firstSeenAt": "2026-09-28T22:43:43.162Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7220,7 +7220,7 @@
     "salary": "",
     "postedAt": 1720450042000,
     "firstSeenAt": "2026-10-06T21:55:29.063Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7542,7 +7542,7 @@
     "salary": "",
     "postedAt": 1792055328000,
     "firstSeenAt": "2026-10-15T15:47:57.949Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7684,9 +7684,9 @@
     "key": "keeper security|lead qa engineer, enterprise platform",
     "title": "Lead QA Engineer, Enterprise Platform",
     "company": "Keeper Security",
-    "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4453341009",
-    "location": "Remote, US; Remote, US",
-    "source": "greenhouse:keepersecurity",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Anywhere in the World",
+    "source": "weworkremotely",
     "matched": [
       "playwright",
       "cypress",
@@ -7694,9 +7694,9 @@
       "typescript"
     ],
     "salary": "",
-    "postedAt": 1792077049000,
+    "postedAt": 1796018656000,
     "firstSeenAt": "2026-10-20T02:07:36.104Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7716,8 +7716,8 @@
     "postedAt": 1791481355000,
     "firstSeenAt": "2026-10-20T02:07:36.104Z",
     "lastSeenAt": "2026-12-09T07:57:09.225Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "microsourcing|automation engineer": {
     "key": "microsourcing|automation engineer",
@@ -7828,7 +7828,7 @@
     "salary": "",
     "postedAt": 1792654661752,
     "firstSeenAt": "2026-10-22T10:35:13.460Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7865,7 +7865,7 @@
     "salary": "",
     "postedAt": 1792798894000,
     "firstSeenAt": "2026-10-23T01:53:39.965Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7924,8 +7924,8 @@
     "postedAt": 1792770454000,
     "firstSeenAt": "2026-10-23T15:56:34.916Z",
     "lastSeenAt": "2026-12-09T07:57:09.225Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "akamai technologies|software development engineer in test ii": {
     "key": "akamai technologies|software development engineer in test ii",
@@ -7960,7 +7960,7 @@
     "salary": "",
     "postedAt": 1792706809510,
     "firstSeenAt": "2026-10-23T20:42:17.400Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -7980,7 +7980,7 @@
     "salary": "",
     "postedAt": 1778602679000,
     "firstSeenAt": "2026-10-24T01:58:01.645Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -8289,7 +8289,7 @@
     "salary": "",
     "postedAt": 1793810347000,
     "firstSeenAt": "2026-11-04T22:53:24.832Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -8309,7 +8309,7 @@
     "salary": "",
     "postedAt": 1793889592000,
     "firstSeenAt": "2026-11-05T22:54:01.011Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -8329,7 +8329,7 @@
     "salary": "",
     "postedAt": 1793889588000,
     "firstSeenAt": "2026-11-06T13:15:22.140Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -8426,8 +8426,8 @@
     "postedAt": 1794168867000,
     "firstSeenAt": "2026-11-08T21:26:01.176Z",
     "lastSeenAt": "2026-11-09T14:20:07.222Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "description ciklum|senior automation qa (javascript) engineer": {
     "key": "description ciklum|senior automation qa (javascript) engineer",
@@ -8463,8 +8463,8 @@
     "postedAt": 1794184715000,
     "firstSeenAt": "2026-11-09T03:01:17.799Z",
     "lastSeenAt": "2026-11-10T00:55:54.618Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "description ciklum|expert automation qa engineer": {
     "key": "description ciklum|expert automation qa engineer",
@@ -8482,8 +8482,8 @@
     "postedAt": 1794180964000,
     "firstSeenAt": "2026-11-09T03:01:17.799Z",
     "lastSeenAt": "2026-11-10T00:55:54.618Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "super dispatch|senior test automation engineer": {
     "key": "super dispatch|senior test automation engineer",
@@ -8578,7 +8578,7 @@
     "salary": "1090000-1480000 HUF",
     "postedAt": 1793959710000,
     "firstSeenAt": "2026-11-12T22:57:00.681Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -8769,7 +8769,7 @@
     "salary": "",
     "postedAt": 1794917817854,
     "firstSeenAt": "2026-11-18T00:01:41.662Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9123,7 +9123,7 @@
     "salary": "",
     "postedAt": 1784535822000,
     "firstSeenAt": "2026-11-26T15:45:02.190Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9161,7 +9161,7 @@
     "salary": "$220K – $270K • Offers Equity",
     "postedAt": 1795025489936,
     "firstSeenAt": "2026-11-27T15:35:50.794Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9257,7 +9257,7 @@
     "salary": "$125K – $140K • Offers Equity",
     "postedAt": 1796087236804,
     "firstSeenAt": "2026-12-01T08:00:01.520Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9295,8 +9295,8 @@
     "postedAt": 1796245205007,
     "firstSeenAt": "2026-12-04T09:20:45.906Z",
     "lastSeenAt": "2026-12-09T07:57:09.225Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-10T01:47:36.660Z"
   },
   "myneva|software engineer (m/f/d) – quality assurance & test automation (web+java)": {
     "key": "myneva|software engineer (m/f/d) – quality assurance & test automation (web+java)",
@@ -9328,9 +9328,9 @@
       "javascript"
     ],
     "salary": "",
-    "postedAt": 1796443410000,
+    "postedAt": 1796833774000,
     "firstSeenAt": "2026-12-05T04:46:01.874Z",
-    "lastSeenAt": "2026-12-06T11:41:30.355Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9386,7 +9386,7 @@
     "salary": "",
     "postedAt": 1687956209791,
     "firstSeenAt": "2026-12-06T11:41:30.355Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9423,7 +9423,7 @@
     "salary": "",
     "postedAt": 1796756653000,
     "firstSeenAt": "2026-12-08T22:39:52.283Z",
-    "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   },
@@ -9442,6 +9442,62 @@
     "postedAt": 1796709153000,
     "firstSeenAt": "2026-12-08T22:39:52.283Z",
     "lastSeenAt": "2026-12-09T07:57:09.225Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "tensorpass|release and quality engineer": {
+    "key": "tensorpass|release and quality engineer",
+    "title": "Release and Quality Engineer",
+    "company": "TensorPass",
+    "url": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer?utm_source=api",
+    "location": "Worldwide (no restriction)",
+    "source": "himalayas",
+    "matched": [
+      "playwright",
+      "typescript"
+    ],
+    "salary": "",
+    "postedAt": 1796857886000,
+    "firstSeenAt": "2026-12-10T01:47:36.660Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "rubyplay|qa engineer": {
+    "key": "rubyplay|qa engineer",
+    "title": "QA Engineer",
+    "company": "RubyPlay",
+    "url": "https://himalayas.app/companies/rubyplay/jobs/qa-engineer-6166664653?utm_source=api",
+    "location": "Romania",
+    "source": "himalayas",
+    "matched": [
+      "playwright",
+      "cypress",
+      "javascript",
+      "typescript"
+    ],
+    "salary": "",
+    "postedAt": 1796852808000,
+    "firstSeenAt": "2026-12-10T01:47:36.660Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "trideca|automation engineer qa": {
+    "key": "trideca|automation engineer qa",
+    "title": "Automation Engineer QA",
+    "company": "Trideca",
+    "url": "https://himalayas.app/companies/trideca/jobs/automation-engineer-qa?utm_source=api",
+    "location": "Australia",
+    "source": "himalayas",
+    "matched": [
+      "playwright",
+      "javascript"
+    ],
+    "salary": "",
+    "postedAt": 1796808660000,
+    "firstSeenAt": "2026-12-10T01:47:36.660Z",
+    "lastSeenAt": "2026-12-10T01:47:36.660Z",
     "active": true,
     "expiredAt": null
   }
