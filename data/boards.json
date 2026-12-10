@@ -1631,7 +1631,6 @@
     "americanveterinarygroup",
     "sheetz",
     "relae",
-    "abc",
     "lovelytics",
     "clearwater",
     "rushdownstudios",
@@ -1726,7 +1725,8 @@
     "aypapower",
     "hanwhadatacenters",
     "tide",
-    "visitingmedia"
+    "visitingmedia",
+    "tazapay"
   ],
   "lever": [
     "binance",
@@ -1803,7 +1803,6 @@
     "plume",
     "jumpcloud",
     "wishpond",
-    "3pillarglobal",
     "makpar",
     "foodsmart",
     "okendo",
@@ -3287,7 +3286,6 @@
     "frontier",
     "cosmic-robotics",
     "praxisrobotics",
-    "context",
     "trading212",
     "foundry-for-good"
   ],
@@ -3959,7 +3957,10 @@
     "lever/2brains",
     "lever/cority",
     "ashby/parabola-io",
-    "recruitee/projecty"
+    "recruitee/projecty",
+    "greenhouse/abc",
+    "lever/3pillarglobal",
+    "ashby/context"
   ],
   "recruitee": [
     "medmehealth",
