@@ -1726,7 +1726,11 @@
     "hanwhadatacenters",
     "tide",
     "visitingmedia",
-    "tazapay"
+    "tazapay",
+    "nextroll",
+    "hypr",
+    "found",
+    "mdc"
   ],
   "lever": [
     "binance",
@@ -2005,7 +2009,6 @@
     "arbitrum-opco",
     "fundrise",
     "pigment",
-    "revhealth",
     "waabi",
     "valdera",
     "startengine",
@@ -2463,7 +2466,8 @@
     "cx2",
     "surglogs",
     "worldwidemissioncritical",
-    "audinate"
+    "audinate",
+    "lemnis"
   ],
   "ashby": [
     "clerk",
@@ -3287,7 +3291,12 @@
     "cosmic-robotics",
     "praxisrobotics",
     "trading212",
-    "foundry-for-good"
+    "foundry-for-good",
+    "solidgate",
+    "navi",
+    "oneapp",
+    "commence",
+    "ora"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3960,7 +3969,9 @@
     "recruitee/projecty",
     "greenhouse/abc",
     "lever/3pillarglobal",
-    "ashby/context"
+    "ashby/context",
+    "recruitee/blocktech",
+    "lever/revhealth"
   ],
   "recruitee": [
     "medmehealth",
@@ -4034,7 +4045,6 @@
     "biqh",
     "biscuitinternational",
     "biximontreal",
-    "blocktech",
     "bloem",
     "bluecrux",
     "blueforest",
