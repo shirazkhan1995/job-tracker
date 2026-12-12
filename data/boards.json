@@ -1730,7 +1730,10 @@
     "nextroll",
     "hypr",
     "found",
-    "mdc"
+    "mdc",
+    "air",
+    "ora",
+    "aquia"
   ],
   "lever": [
     "binance",
@@ -2761,7 +2764,6 @@
     "tennr",
     "salient",
     "magicpatterns",
-    "rollstack",
     "goveagle",
     "coperniq",
     "pirros",
@@ -3296,7 +3298,9 @@
     "navi",
     "oneapp",
     "commence",
-    "ora"
+    "ora",
+    "gdi",
+    "wheel"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3971,7 +3975,8 @@
     "lever/3pillarglobal",
     "ashby/context",
     "recruitee/blocktech",
-    "lever/revhealth"
+    "lever/revhealth",
+    "ashby/rollstack"
   ],
   "recruitee": [
     "medmehealth",
@@ -5416,7 +5421,8 @@
     "informed",
     "greenpeaceinternational",
     "netzbest",
-    "tylko"
+    "tylko",
+    "valantic"
   ],
   "smartrecruiters": [
     "clerky",

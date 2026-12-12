@@ -500,7 +500,7 @@
     "salary": "",
     "postedAt": 1783310650234,
     "firstSeenAt": "2026-07-13T20:22:16.820Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -2288,7 +2288,7 @@
     "salary": "",
     "postedAt": 1767877128000,
     "firstSeenAt": "2026-07-14T10:40:32.477Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -3332,7 +3332,7 @@
     "salary": "",
     "postedAt": 1784320227000,
     "firstSeenAt": "2026-07-19T12:33:26.829Z",
-    "lastSeenAt": "2026-12-10T21:19:24.717Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -4007,7 +4007,7 @@
     "salary": "",
     "postedAt": 1782226296318,
     "firstSeenAt": "2026-07-22T13:02:48.826Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -4139,7 +4139,7 @@
     "salary": "",
     "postedAt": 1784910756460,
     "firstSeenAt": "2026-07-24T19:03:14.763Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -4178,7 +4178,7 @@
     "salary": "",
     "postedAt": 1781191392000,
     "firstSeenAt": "2026-07-25T01:09:14.571Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -4432,7 +4432,7 @@
     "salary": "",
     "postedAt": 1770632370000,
     "firstSeenAt": "2026-07-29T01:01:23.781Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -4661,8 +4661,8 @@
     "postedAt": 1794432461000,
     "firstSeenAt": "2026-08-03T08:53:23.528Z",
     "lastSeenAt": "2026-11-11T23:45:13.288Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-12T09:02:25.177Z"
   },
   "ioet|jr. sdet": {
     "key": "ioet|jr. sdet",
@@ -4871,7 +4871,7 @@
     "salary": "",
     "postedAt": 1794933884289,
     "firstSeenAt": "2026-08-05T01:00:52.975Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -5084,8 +5084,8 @@
     "postedAt": 1794329852000,
     "firstSeenAt": "2026-08-11T00:07:29.368Z",
     "lastSeenAt": "2026-11-11T13:00:43.183Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-12T09:02:25.177Z"
   },
   "arhs|test automation engineer": {
     "key": "arhs|test automation engineer",
@@ -6553,7 +6553,7 @@
     "salary": "",
     "postedAt": 1757540181000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -6574,7 +6574,7 @@
     "salary": "",
     "postedAt": 1760543210000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -6956,7 +6956,7 @@
     "salary": "",
     "postedAt": 1775490479000,
     "firstSeenAt": "2026-09-28T22:43:43.162Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7220,7 +7220,7 @@
     "salary": "",
     "postedAt": 1720450042000,
     "firstSeenAt": "2026-10-06T21:55:29.063Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7542,7 +7542,7 @@
     "salary": "",
     "postedAt": 1792055328000,
     "firstSeenAt": "2026-10-15T15:47:57.949Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7828,7 +7828,7 @@
     "salary": "",
     "postedAt": 1792654661752,
     "firstSeenAt": "2026-10-22T10:35:13.460Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7865,7 +7865,7 @@
     "salary": "",
     "postedAt": 1792798894000,
     "firstSeenAt": "2026-10-23T01:53:39.965Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7960,7 +7960,7 @@
     "salary": "",
     "postedAt": 1792706809510,
     "firstSeenAt": "2026-10-23T20:42:17.400Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -7980,7 +7980,7 @@
     "salary": "",
     "postedAt": 1778602679000,
     "firstSeenAt": "2026-10-24T01:58:01.645Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -8289,7 +8289,7 @@
     "salary": "",
     "postedAt": 1793810347000,
     "firstSeenAt": "2026-11-04T22:53:24.832Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -8501,8 +8501,8 @@
     "postedAt": 1794350991000,
     "firstSeenAt": "2026-11-11T03:02:36.996Z",
     "lastSeenAt": "2026-11-11T13:00:43.183Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-12T09:02:25.177Z"
   },
   "headquarters|ai solutions engineer - agents & automation - north macedonia": {
     "key": "headquarters|ai solutions engineer - agents & automation - north macedonia",
@@ -8520,8 +8520,8 @@
     "postedAt": 1794349076000,
     "firstSeenAt": "2026-11-11T03:02:36.996Z",
     "lastSeenAt": "2026-11-11T13:00:43.183Z",
-    "active": true,
-    "expiredAt": null
+    "active": false,
+    "expiredAt": "2026-12-12T09:02:25.177Z"
   },
   "tilda research|automation engineer — sdet": {
     "key": "tilda research|automation engineer — sdet",
@@ -8578,7 +8578,7 @@
     "salary": "1090000-1480000 HUF",
     "postedAt": 1793959710000,
     "firstSeenAt": "2026-11-12T22:57:00.681Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -8769,7 +8769,7 @@
     "salary": "",
     "postedAt": 1794917817854,
     "firstSeenAt": "2026-11-18T00:01:41.662Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -9123,7 +9123,7 @@
     "salary": "",
     "postedAt": 1784535822000,
     "firstSeenAt": "2026-11-26T15:45:02.190Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -9161,7 +9161,7 @@
     "salary": "$220K – $270K • Offers Equity",
     "postedAt": 1795025489936,
     "firstSeenAt": "2026-11-27T15:35:50.794Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -9257,7 +9257,7 @@
     "salary": "$125K – $140K • Offers Equity",
     "postedAt": 1796087236804,
     "firstSeenAt": "2026-12-01T08:00:01.520Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -9386,7 +9386,7 @@
     "salary": "",
     "postedAt": 1687956209791,
     "firstSeenAt": "2026-12-06T11:41:30.355Z",
-    "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   },
@@ -9535,6 +9535,64 @@
     "postedAt": 1796915651000,
     "firstSeenAt": "2026-12-11T12:19:43.325Z",
     "lastSeenAt": "2026-12-11T12:19:43.325Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "99brightminds|qa cms engineer": {
+    "key": "99brightminds|qa cms engineer",
+    "title": "QA CMS Engineer",
+    "company": "99brightminds",
+    "url": "https://himalayas.app/companies/99brightminds/jobs/qa-cms-engineer?utm_source=api",
+    "location": "Egypt",
+    "source": "himalayas",
+    "matched": [
+      "playwright",
+      "cypress",
+      "javascript"
+    ],
+    "salary": "",
+    "postedAt": 1797001171000,
+    "firstSeenAt": "2026-12-12T09:02:25.177Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "pairsoft|qa automation engineer": {
+    "key": "pairsoft|qa automation engineer",
+    "title": "QA Automation Engineer",
+    "company": "PairSoft",
+    "url": "https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer?utm_source=api",
+    "location": "India",
+    "source": "himalayas",
+    "matched": [
+      "playwright",
+      "cypress",
+      "javascript",
+      "typescript"
+    ],
+    "salary": "",
+    "postedAt": 1796994663000,
+    "firstSeenAt": "2026-12-12T09:02:25.177Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
+    "active": true,
+    "expiredAt": null
+  },
+  "zeta global|senior qa engineer, data analytics": {
+    "key": "zeta global|senior qa engineer, data analytics",
+    "title": "Senior QA Engineer, Data Analytics  ",
+    "company": "Zeta Global",
+    "url": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281763004",
+    "location": "San Francisco, CA; Remote - US",
+    "source": "greenhouse:zetaglobal",
+    "matched": [
+      "playwright",
+      "cypress",
+      "typescript"
+    ],
+    "salary": "",
+    "postedAt": 1797024031000,
+    "firstSeenAt": "2026-12-12T09:02:25.177Z",
+    "lastSeenAt": "2026-12-12T09:02:25.177Z",
     "active": true,
     "expiredAt": null
   }
