@@ -422,7 +422,6 @@
     "censys",
     "earnin",
     "instride",
-    "wongdoody",
     "industrialelectricmanufacturing",
     "nexgencloud",
     "bennie",
@@ -951,7 +950,6 @@
     "onxmaps",
     "acadiapharmaceuticals",
     "campminder",
-    "extenteam",
     "juvare",
     "hudl",
     "energysolutions",
@@ -1540,7 +1538,6 @@
     "wallstreetprep",
     "outrider",
     "missiononemedia",
-    "forcetherapeutics",
     "acklenavenue",
     "armorcode",
     "lemurianlabs",
@@ -3301,7 +3298,10 @@
     "commence",
     "ora",
     "gdi",
-    "wheel"
+    "wheel",
+    "olympus",
+    "constellationspace",
+    "boost"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3977,7 +3977,10 @@
     "ashby/context",
     "recruitee/blocktech",
     "lever/revhealth",
-    "ashby/rollstack"
+    "ashby/rollstack",
+    "greenhouse/wongdoody",
+    "greenhouse/extenteam",
+    "greenhouse/forcetherapeutics"
   ],
   "recruitee": [
     "medmehealth",
@@ -5424,7 +5427,8 @@
     "netzbest",
     "tylko",
     "valantic",
-    "saltybrands"
+    "saltybrands",
+    "mainwebsolutions"
   ],
   "smartrecruiters": [
     "clerky",
