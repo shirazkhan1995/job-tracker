@@ -2393,7 +2393,6 @@
     "vendavo",
     "servicerocket",
     "boardintelligence",
-    "orbitalsidekick",
     "softdocs",
     "max-retail",
     "symplicity",
@@ -2473,7 +2472,10 @@
     "worldwidemissioncritical",
     "audinate",
     "lemnis",
-    "recess"
+    "recess",
+    "arrivelogistics",
+    "reign",
+    "nokomis-strategies"
   ],
   "ashby": [
     "clerk",
@@ -2951,7 +2953,6 @@
     "withflex",
     "paradigmai",
     "mosaic",
-    "airtable",
     "evolve",
     "lumos",
     "miro",
@@ -3306,7 +3307,9 @@
     "wheel",
     "olympus",
     "constellationspace",
-    "boost"
+    "boost",
+    "scorecard",
+    "kargo"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3986,7 +3989,9 @@
     "greenhouse/wongdoody",
     "greenhouse/extenteam",
     "greenhouse/forcetherapeutics",
-    "lever/zushealth"
+    "lever/zushealth",
+    "lever/orbitalsidekick",
+    "ashby/airtable"
   ],
   "recruitee": [
     "medmehealth",
