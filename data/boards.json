@@ -1735,7 +1735,10 @@
     "tract",
     "astspacemobile",
     "pulsebiosciences",
-    "myto"
+    "myto",
+    "ojin",
+    "a24",
+    "avantiico"
   ],
   "lever": [
     "binance",
@@ -3178,7 +3181,6 @@
     "crux",
     "sidekick",
     "change",
-    "brighterly",
     "generate",
     "vega",
     "glide",
@@ -3995,7 +3997,8 @@
     "ashby/airtable",
     "greenhouse/pandvil",
     "greenhouse/workboard",
-    "lever/adventus"
+    "lever/adventus",
+    "ashby/brighterly"
   ],
   "recruitee": [
     "medmehealth",
@@ -5445,7 +5448,9 @@
     "saltybrands",
     "mainwebsolutions",
     "pandadrum",
-    "creoline"
+    "creoline",
+    "purazell",
+    "altscore"
   ],
   "smartrecruiters": [
     "clerky",
