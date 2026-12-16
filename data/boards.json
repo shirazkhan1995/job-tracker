@@ -1590,7 +1590,6 @@
     "atoms",
     "revolutionmedicines",
     "peregrinehealth",
-    "pandvil",
     "parametrix",
     "c3integratedsolutions",
     "ays",
@@ -1734,9 +1733,9 @@
     "indeed",
     "neteasegames",
     "tract",
-    "workboard",
     "astspacemobile",
-    "pulsebiosciences"
+    "pulsebiosciences",
+    "myto"
   ],
   "lever": [
     "binance",
@@ -2243,7 +2242,6 @@
     "leadershipconnect",
     "onceuponafarm",
     "corebts",
-    "adventus",
     "brilliant",
     "qualysoft",
     "resilinc",
@@ -2475,7 +2473,9 @@
     "recess",
     "arrivelogistics",
     "reign",
-    "nokomis-strategies"
+    "nokomis-strategies",
+    "ashoka",
+    "ognomy-sleep"
   ],
   "ashby": [
     "clerk",
@@ -3309,7 +3309,8 @@
     "constellationspace",
     "boost",
     "scorecard",
-    "kargo"
+    "kargo",
+    "newlantern"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3991,7 +3992,10 @@
     "greenhouse/forcetherapeutics",
     "lever/zushealth",
     "lever/orbitalsidekick",
-    "ashby/airtable"
+    "ashby/airtable",
+    "greenhouse/pandvil",
+    "greenhouse/workboard",
+    "lever/adventus"
   ],
   "recruitee": [
     "medmehealth",
