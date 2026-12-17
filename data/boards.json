@@ -1473,7 +1473,6 @@
     "konovo",
     "ivxhealth",
     "intersystems",
-    "whitespace",
     "axonius",
     "attaintalent",
     "flumehealth",
@@ -2478,7 +2477,8 @@
     "reign",
     "nokomis-strategies",
     "ashoka",
-    "ognomy-sleep"
+    "ognomy-sleep",
+    "crossfit"
   ],
   "ashby": [
     "clerk",
@@ -3312,7 +3312,8 @@
     "boost",
     "scorecard",
     "kargo",
-    "newlantern"
+    "newlantern",
+    "nimbl"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -3998,7 +3999,9 @@
     "greenhouse/pandvil",
     "greenhouse/workboard",
     "lever/adventus",
-    "ashby/brighterly"
+    "ashby/brighterly",
+    "recruitee/entyre",
+    "greenhouse/whitespace"
   ],
   "recruitee": [
     "medmehealth",
@@ -4173,7 +4176,6 @@
     "enseradesign",
     "enspired",
     "enterprise",
-    "entyre",
     "enviemholdingbv",
     "envipco",
     "epilot",
@@ -5450,7 +5452,8 @@
     "pandadrum",
     "creoline",
     "purazell",
-    "altscore"
+    "altscore",
+    "alphorm"
   ],
   "smartrecruiters": [
     "clerky",
