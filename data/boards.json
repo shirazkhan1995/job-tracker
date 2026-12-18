@@ -1737,7 +1737,9 @@
     "myto",
     "ojin",
     "a24",
-    "avantiico"
+    "avantiico",
+    "entera",
+    "crossroads"
   ],
   "lever": [
     "binance",
@@ -2478,7 +2480,8 @@
     "nokomis-strategies",
     "ashoka",
     "ognomy-sleep",
-    "crossfit"
+    "crossfit",
+    "shakacode"
   ],
   "ashby": [
     "clerk",
@@ -2524,7 +2527,6 @@
     "wirescreen",
     "compa",
     "eagle",
-    "tetsuwan",
     "stream",
     "tracelabs",
     "kong",
@@ -4001,7 +4003,8 @@
     "lever/adventus",
     "ashby/brighterly",
     "recruitee/entyre",
-    "greenhouse/whitespace"
+    "greenhouse/whitespace",
+    "ashby/tetsuwan"
   ],
   "recruitee": [
     "medmehealth",
