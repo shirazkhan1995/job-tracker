@@ -1,15 +1,18 @@
 # Job Tracker Report — 2026-12-18
 
 > Filter: (playwright OR puppeteer OR cypress OR webdriverio OR webdriver.io OR wdio) AND (javascript OR typescript) · remote only · all open postings
-> Scanned: 133599 jobs from 4998 sources (4993 ATS boards polled, 88 newly discovered)
+> Scanned: 130000 jobs from 5000 sources (4995 ATS boards polled, 72 newly discovered)
 
-## 💼 New remote matches (0)
+## 💼 New remote matches (1)
 
-_No new matches today._
+### Senior Quality Assurance Automation Engineer - Lima, Peru — Stellus Rx
+- **Posted:** 2026-12-18 · **Location:** Peru · **Source:** himalayas
+- **Matched:** cypress, javascript
+- **Link:** https://himalayas.app/companies/stellus-rx/jobs/senior-quality-assurance-automation-engineer-lima-peru?utm_source=api
 
-## ⚠️ Source errors (195 total)
+## ⚠️ Source errors (208 total)
 
-- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 30 boards (e.g. 7digital, 2050partners, 383project); will retry next run
-- greenhouse: HTTP 429 — 120 boards (e.g. agilityrobotics, erasca, interwellhealth); will retry next run
-- workable: HTTP 429 — 41 boards (e.g. acumentechnology, acusensus-australia, acumentechnology); will retry next run
+- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 30 boards (e.g. 2050partners, 383project, 7digital); will retry next run
+- greenhouse: HTTP 429 — 133 boards (e.g. poppulo, imaginepediatrics, fxpro); will retry next run
+- workable: HTTP 429 — 41 boards (e.g. acumentechnology, acumentechnology, acumentechnology); will retry next run
 - recruitee: HTTP 403 — 4 boards (e.g. epicdata, tensquaregames, airsave); will retry next run

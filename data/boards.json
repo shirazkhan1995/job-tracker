@@ -1091,7 +1091,6 @@
     "maxwell",
     "hone",
     "wheelhouse",
-    "modernmenopause",
     "nintex",
     "schoolstatus",
     "hubblenetwork",
@@ -1739,7 +1738,8 @@
     "a24",
     "avantiico",
     "entera",
-    "crossroads"
+    "crossroads",
+    "spiro"
   ],
   "lever": [
     "binance",
@@ -2481,7 +2481,8 @@
     "ashoka",
     "ognomy-sleep",
     "crossfit",
-    "shakacode"
+    "shakacode",
+    "lalamove"
   ],
   "ashby": [
     "clerk",
@@ -2881,7 +2882,6 @@
     "salespatriot",
     "weave",
     "hud",
-    "pave-robotics",
     "solidroad",
     "afterquery",
     "harperinsure",
@@ -4004,7 +4004,9 @@
     "ashby/brighterly",
     "recruitee/entyre",
     "greenhouse/whitespace",
-    "ashby/tetsuwan"
+    "ashby/tetsuwan",
+    "greenhouse/modernmenopause",
+    "ashby/pave-robotics"
   ],
   "recruitee": [
     "medmehealth",
@@ -5456,7 +5458,8 @@
     "creoline",
     "purazell",
     "altscore",
-    "alphorm"
+    "alphorm",
+    "mytower"
   ],
   "smartrecruiters": [
     "clerky",
