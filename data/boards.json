@@ -1740,7 +1740,11 @@
     "entera",
     "crossroads",
     "spiro",
-    "zetacharterschools"
+    "zetacharterschools",
+    "revance",
+    "liventus",
+    "corvusrobotics",
+    "criticalfacilitygroup"
   ],
   "lever": [
     "binance",
@@ -3317,7 +3321,8 @@
     "kargo",
     "newlantern",
     "nimbl",
-    "phia"
+    "phia",
+    "ciroos"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -4008,7 +4013,10 @@
     "greenhouse/whitespace",
     "ashby/tetsuwan",
     "greenhouse/modernmenopause",
-    "ashby/pave-robotics"
+    "ashby/pave-robotics",
+    "recruitee/tab",
+    "recruitee/momentumdata",
+    "recruitee/jetrails"
   ],
   "recruitee": [
     "medmehealth",
@@ -4663,7 +4671,6 @@
     "incentivio",
     "channext",
     "bakertilly",
-    "tab",
     "reframe",
     "arq",
     "soundboks",
@@ -5025,7 +5032,6 @@
     "wphaton",
     "knuddels",
     "talent",
-    "momentumdata",
     "kanzleibrands",
     "kalibrate",
     "summit",
@@ -5254,7 +5260,6 @@
     "nextventures",
     "informationfactory",
     "ggzcentraal",
-    "jetrails",
     "spocket",
     "dawntechnology",
     "altrecht",

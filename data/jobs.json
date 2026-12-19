@@ -500,7 +500,7 @@
     "salary": "",
     "postedAt": 1783310650234,
     "firstSeenAt": "2026-07-13T20:22:16.820Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -2288,7 +2288,7 @@
     "salary": "",
     "postedAt": 1767877128000,
     "firstSeenAt": "2026-07-14T10:40:32.477Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -3332,7 +3332,7 @@
     "salary": "",
     "postedAt": 1784320227000,
     "firstSeenAt": "2026-07-19T12:33:26.829Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4007,7 +4007,7 @@
     "salary": "",
     "postedAt": 1782226296318,
     "firstSeenAt": "2026-07-22T13:02:48.826Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4025,11 +4025,11 @@
       "typescript"
     ],
     "salary": "",
-    "postedAt": 1792427285000,
+    "postedAt": 1797629063000,
     "firstSeenAt": "2026-07-23T01:08:57.269Z",
-    "lastSeenAt": "2026-10-20T15:52:22.264Z",
-    "active": false,
-    "expiredAt": "2026-11-20T14:23:04.144Z"
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
+    "active": true,
+    "expiredAt": null
   },
   "bask health|mid-senior quality assurance (qa) engineer (egypt only)": {
     "key": "bask health|mid-senior quality assurance (qa) engineer (egypt only)",
@@ -4081,11 +4081,11 @@
       "typescript"
     ],
     "salary": "",
-    "postedAt": 1793538821000,
+    "postedAt": 1797628676000,
     "firstSeenAt": "2026-07-24T01:00:15.329Z",
-    "lastSeenAt": "2026-11-02T02:48:13.428Z",
-    "active": false,
-    "expiredAt": "2026-12-02T09:24:54.492Z"
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
+    "active": true,
+    "expiredAt": null
   },
   "cxm direct llc|full-stack qa engineer": {
     "key": "cxm direct llc|full-stack qa engineer",
@@ -4139,7 +4139,7 @@
     "salary": "",
     "postedAt": 1784910756460,
     "firstSeenAt": "2026-07-24T19:03:14.763Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4158,7 +4158,7 @@
     "salary": "",
     "postedAt": 1757425685971,
     "firstSeenAt": "2026-07-25T01:09:14.571Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4178,7 +4178,7 @@
     "salary": "",
     "postedAt": 1781191392000,
     "firstSeenAt": "2026-07-25T01:09:14.571Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4432,7 +4432,7 @@
     "salary": "",
     "postedAt": 1770632370000,
     "firstSeenAt": "2026-07-29T01:01:23.781Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -4871,7 +4871,7 @@
     "salary": "",
     "postedAt": 1794933884289,
     "firstSeenAt": "2026-08-05T01:00:52.975Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -5270,7 +5270,7 @@
     "salary": "",
     "postedAt": 1797455472000,
     "firstSeenAt": "2026-08-13T07:02:14.077Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -6553,7 +6553,7 @@
     "salary": "",
     "postedAt": 1757540181000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -6574,7 +6574,7 @@
     "salary": "",
     "postedAt": 1760543210000,
     "firstSeenAt": "2026-09-19T19:36:11.358Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -6956,7 +6956,7 @@
     "salary": "",
     "postedAt": 1775490479000,
     "firstSeenAt": "2026-09-28T22:43:43.162Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -7220,7 +7220,7 @@
     "salary": "",
     "postedAt": 1720450042000,
     "firstSeenAt": "2026-10-06T21:55:29.063Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -7542,7 +7542,7 @@
     "salary": "",
     "postedAt": 1792055328000,
     "firstSeenAt": "2026-10-15T15:47:57.949Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -7865,7 +7865,7 @@
     "salary": "",
     "postedAt": 1792798894000,
     "firstSeenAt": "2026-10-23T01:53:39.965Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -7960,7 +7960,7 @@
     "salary": "",
     "postedAt": 1792706809510,
     "firstSeenAt": "2026-10-23T20:42:17.400Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -7980,7 +7980,7 @@
     "salary": "",
     "postedAt": 1778602679000,
     "firstSeenAt": "2026-10-24T01:58:01.645Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -8309,7 +8309,7 @@
     "salary": "",
     "postedAt": 1793889592000,
     "firstSeenAt": "2026-11-05T22:54:01.011Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -8329,7 +8329,7 @@
     "salary": "",
     "postedAt": 1793889588000,
     "firstSeenAt": "2026-11-06T13:15:22.140Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -8578,7 +8578,7 @@
     "salary": "1090000-1480000 HUF",
     "postedAt": 1793959710000,
     "firstSeenAt": "2026-11-12T22:57:00.681Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -8769,7 +8769,7 @@
     "salary": "",
     "postedAt": 1794917817854,
     "firstSeenAt": "2026-11-18T00:01:41.662Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9065,7 +9065,7 @@
     "salary": "",
     "postedAt": 1795564530000,
     "firstSeenAt": "2026-11-25T16:02:39.149Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9123,7 +9123,7 @@
     "salary": "",
     "postedAt": 1784535822000,
     "firstSeenAt": "2026-11-26T15:45:02.190Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9161,7 +9161,7 @@
     "salary": "$220K – $270K • Offers Equity",
     "postedAt": 1795025489936,
     "firstSeenAt": "2026-11-27T15:35:50.794Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9257,7 +9257,7 @@
     "salary": "$125K – $140K • Offers Equity",
     "postedAt": 1796087236804,
     "firstSeenAt": "2026-12-01T08:00:01.520Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9386,7 +9386,7 @@
     "salary": "",
     "postedAt": 1687956209791,
     "firstSeenAt": "2026-12-06T11:41:30.355Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9592,7 +9592,7 @@
     "salary": "",
     "postedAt": 1797024031000,
     "firstSeenAt": "2026-12-12T09:02:25.177Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9667,7 +9667,7 @@
     "salary": "",
     "postedAt": 1797252801188,
     "firstSeenAt": "2026-12-15T08:58:06.232Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9705,7 +9705,7 @@
     "salary": "",
     "postedAt": 1797353195000,
     "firstSeenAt": "2026-12-16T05:16:26.876Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9725,7 +9725,7 @@
     "salary": "",
     "postedAt": 1797353017144,
     "firstSeenAt": "2026-12-16T05:16:26.876Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9743,7 +9743,7 @@
     "salary": "",
     "postedAt": 1797337222000,
     "firstSeenAt": "2026-12-16T16:22:44.570Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9761,7 +9761,7 @@
     "salary": "",
     "postedAt": 1797321622000,
     "firstSeenAt": "2026-12-16T16:22:44.570Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9837,7 +9837,7 @@
     "salary": "",
     "postedAt": 1782392110000,
     "firstSeenAt": "2026-12-17T11:58:56.978Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   },
@@ -9855,7 +9855,7 @@
     "salary": "",
     "postedAt": 1797585021000,
     "firstSeenAt": "2026-12-18T11:38:20.861Z",
-    "lastSeenAt": "2026-12-18T21:23:19.684Z",
+    "lastSeenAt": "2026-12-19T02:36:49.411Z",
     "active": true,
     "expiredAt": null
   }
