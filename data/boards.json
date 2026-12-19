@@ -1253,7 +1253,6 @@
     "netdocuments",
     "strike",
     "focalsystems",
-    "espresa",
     "factored",
     "memoryblue",
     "octave",
@@ -1744,7 +1743,9 @@
     "revance",
     "liventus",
     "corvusrobotics",
-    "criticalfacilitygroup"
+    "criticalfacilitygroup",
+    "answerrocket",
+    "retailnext"
   ],
   "lever": [
     "binance",
@@ -2487,7 +2488,10 @@
     "ognomy-sleep",
     "crossfit",
     "shakacode",
-    "lalamove"
+    "lalamove",
+    "dataroid",
+    "agicap",
+    "deliverect"
   ],
   "ashby": [
     "clerk",
@@ -2653,7 +2657,6 @@
     "dex",
     "trm-labs",
     "atlas",
-    "rutter",
     "shortstory",
     "freshpaint",
     "curri",
@@ -4016,7 +4019,9 @@
     "ashby/pave-robotics",
     "recruitee/tab",
     "recruitee/momentumdata",
-    "recruitee/jetrails"
+    "recruitee/jetrails",
+    "greenhouse/espresa",
+    "ashby/rutter"
   ],
   "recruitee": [
     "medmehealth",
