@@ -1750,7 +1750,10 @@
     "jamasoftware",
     "alchemer",
     "velora",
-    "leap"
+    "leap",
+    "votesolar",
+    "helium10",
+    "surmodics"
   ],
   "lever": [
     "binance",
@@ -3331,7 +3334,8 @@
     "nimbl",
     "phia",
     "ciroos",
-    "cocoon"
+    "cocoon",
+    "eleos"
   ],
   "invalid": [
     "greenhouse/redpandadata",
