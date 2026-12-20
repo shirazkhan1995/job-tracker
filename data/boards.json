@@ -1745,7 +1745,11 @@
     "corvusrobotics",
     "criticalfacilitygroup",
     "answerrocket",
-    "retailnext"
+    "retailnext",
+    "ashleydigital",
+    "onsource",
+    "oneacrefund",
+    "karmanspacedefense"
   ],
   "lever": [
     "binance",
@@ -3325,7 +3329,8 @@
     "newlantern",
     "nimbl",
     "phia",
-    "ciroos"
+    "ciroos",
+    "cocoon"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -4043,7 +4048,12 @@
     "recruitee/livestorm",
     "recruitee/supersummary",
     "recruitee/demercuurmetalspinningpressingbv",
-    "recruitee/cerbaresearch"
+    "recruitee/cerbaresearch",
+    "recruitee/growprogress",
+    "recruitee/vervegroup",
+    "recruitee/elementinsuranceag",
+    "recruitee/virtualidentity",
+    "recruitee/optiweb"
   ],
   "recruitee": [
     "medmehealth",
@@ -4279,7 +4289,6 @@
     "gridscale",
     "griffinfundinginc",
     "groupemarval",
-    "growprogress",
     "gtowizard",
     "hainmueller",
     "halbersbacherhospitalitygroup",
@@ -4623,7 +4632,6 @@
     "veratronag",
     "vertigis",
     "vertuoza",
-    "vervegroup",
     "vesper",
     "viaamsterdam",
     "vicentra",
@@ -4829,7 +4837,6 @@
     "eiseleflugdienstgmbh",
     "elancite",
     "elanwonen",
-    "elementinsuranceag",
     "elephanttechnologies",
     "endriswagnerundkollegengbr",
     "energyagency",
@@ -5052,7 +5059,6 @@
     "eleven",
     "cctalent",
     "infoprolearning",
-    "virtualidentity",
     "protagene",
     "amperecloud",
     "wimexgruppe",
@@ -5187,7 +5193,6 @@
     "omroepbrabant",
     "oneventproductionco",
     "optics11",
-    "optiweb",
     "outboundoperators",
     "paipartners",
     "paipartnerssas",
