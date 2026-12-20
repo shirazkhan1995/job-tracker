@@ -282,7 +282,6 @@
     "workithealth",
     "chainguard",
     "sambanovasystems",
-    "defenseunicorns",
     "activate",
     "axogen",
     "grovecollaborative",
@@ -448,7 +447,6 @@
     "kayzen",
     "diligentrobotics",
     "boulevard",
-    "interwellhealth",
     "erasca",
     "blackbirdhealth",
     "folxhealth",
@@ -1567,7 +1565,6 @@
     "step",
     "verve",
     "sylogist",
-    "altscore",
     "silversky",
     "timeleft",
     "apiiro",
@@ -1749,7 +1746,11 @@
     "ashleydigital",
     "onsource",
     "oneacrefund",
-    "karmanspacedefense"
+    "karmanspacedefense",
+    "jamasoftware",
+    "alchemer",
+    "velora",
+    "leap"
   ],
   "lever": [
     "binance",
@@ -4053,7 +4054,11 @@
     "recruitee/vervegroup",
     "recruitee/elementinsuranceag",
     "recruitee/virtualidentity",
-    "recruitee/optiweb"
+    "recruitee/optiweb",
+    "greenhouse/defenseunicorns",
+    "greenhouse/interwellhealth",
+    "greenhouse/altscore",
+    "recruitee/universegroup"
   ],
   "recruitee": [
     "medmehealth",
@@ -4613,7 +4618,6 @@
     "umane",
     "umob",
     "unitedalsaqergroup",
-    "universegroup",
     "up42gmbh",
     "urbanarrow",
     "utilityprofit",
