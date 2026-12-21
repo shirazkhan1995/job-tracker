@@ -1754,7 +1754,9 @@
     "votesolar",
     "helium10",
     "surmodics",
-    "spryker"
+    "spryker",
+    "everquote",
+    "ondaro"
   ],
   "lever": [
     "binance",
@@ -3336,7 +3338,8 @@
     "phia",
     "ciroos",
     "cocoon",
-    "eleos"
+    "eleos",
+    "loft"
   ],
   "invalid": [
     "greenhouse/redpandadata",
