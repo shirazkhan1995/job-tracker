@@ -1,18 +1,15 @@
 # Job Tracker Report — 2026-12-21
 
 > Filter: (playwright OR puppeteer OR cypress OR webdriverio OR webdriver.io OR wdio) AND (javascript OR typescript) · remote only · all open postings
-> Scanned: 133091 jobs from 4991 sources (4986 ATS boards polled, 77 newly discovered)
+> Scanned: 131216 jobs from 4993 sources (4988 ATS boards polled, 63 newly discovered)
 
-## 💼 New remote matches (1)
+## 💼 New remote matches (0)
 
-### Senior QA Automation Engineer — Data Edge
-- **Posted:** 2026-12-20 · **Location:** Romania · **Source:** himalayas
-- **Matched:** playwright, javascript, typescript
-- **Link:** https://himalayas.app/companies/data-edge/jobs/senior-qa-automation-engineer?utm_source=api
+_No new matches today._
 
-## ⚠️ Source errors (176 total)
+## ⚠️ Source errors (207 total)
 
-- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 30 boards (e.g. 383project, 7digital, 2050partners); will retry next run
-- greenhouse: HTTP 429 — 107 boards (e.g. striveworks, healios, datagrail); will retry next run
-- workable: HTTP 429 — 35 boards (e.g. acumentechnology, acumentechnology, acusensus-australia); will retry next run
+- bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 30 boards (e.g. 7digital, 2050partners, 383project); will retry next run
+- greenhouse: HTTP 429 — 134 boards (e.g. rubrik, manscaped, poppulo); will retry next run
+- workable: HTTP 429 — 39 boards (e.g. acuity-insights, acumentechnology, acumentechnology); will retry next run
 - recruitee: HTTP 403 — 4 boards (e.g. epicdata, tensquaregames, airsave); will retry next run

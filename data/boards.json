@@ -63,7 +63,6 @@
     "smartasset",
     "lob",
     "flexport",
-    "hive",
     "algolia",
     "checkr",
     "picnicai",
@@ -1756,7 +1755,8 @@
     "surmodics",
     "spryker",
     "everquote",
-    "ondaro"
+    "ondaro",
+    "proton"
   ],
   "lever": [
     "binance",
@@ -4066,7 +4066,8 @@
     "greenhouse/defenseunicorns",
     "greenhouse/interwellhealth",
     "greenhouse/altscore",
-    "recruitee/universegroup"
+    "recruitee/universegroup",
+    "greenhouse/hive"
   ],
   "recruitee": [
     "medmehealth",
@@ -5488,7 +5489,8 @@
     "purazell",
     "altscore",
     "alphorm",
-    "mytower"
+    "mytower",
+    "ambaflex"
   ],
   "smartrecruiters": [
     "clerky",
