@@ -840,7 +840,6 @@
     "trgscreen",
     "kallesgroup",
     "learnlux",
-    "bettinghero",
     "roadie",
     "gruns",
     "hoyoverse",
@@ -1756,7 +1755,11 @@
     "spryker",
     "everquote",
     "ondaro",
-    "proton"
+    "proton",
+    "treelinebiosciences",
+    "definiumtherapeutics",
+    "singulargenomics",
+    "arive"
   ],
   "lever": [
     "binance",
@@ -2502,11 +2505,11 @@
     "lalamove",
     "dataroid",
     "agicap",
-    "deliverect"
+    "deliverect",
+    "deepsky"
   ],
   "ashby": [
     "clerk",
-    "deel",
     "docker",
     "elevenlabs",
     "linear",
@@ -4067,7 +4070,9 @@
     "greenhouse/interwellhealth",
     "greenhouse/altscore",
     "recruitee/universegroup",
-    "greenhouse/hive"
+    "greenhouse/hive",
+    "greenhouse/bettinghero",
+    "ashby/deel"
   ],
   "recruitee": [
     "medmehealth",
