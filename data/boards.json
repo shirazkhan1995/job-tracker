@@ -532,7 +532,6 @@
     "zestai",
     "midihealth",
     "audioeye",
-    "firstprinciples",
     "acquia",
     "fivetran",
     "sproutsocial",
@@ -555,7 +554,6 @@
     "opensesame",
     "sleepdoctor",
     "platformscience",
-    "sfox",
     "oportun",
     "ylopo",
     "montu",
@@ -1171,7 +1169,6 @@
     "cipherhealth",
     "thegoodfoodinstitute",
     "homechef",
-    "unlimitedtechnology",
     "emoneyadvisor",
     "axuall",
     "unanet",
@@ -1759,7 +1756,8 @@
     "treelinebiosciences",
     "definiumtherapeutics",
     "singulargenomics",
-    "arive"
+    "arive",
+    "sweetsecurity"
   ],
   "lever": [
     "binance",
@@ -2506,7 +2504,8 @@
     "dataroid",
     "agicap",
     "deliverect",
-    "deepsky"
+    "deepsky",
+    "visotrust"
   ],
   "ashby": [
     "clerk",
@@ -4072,7 +4071,10 @@
     "recruitee/universegroup",
     "greenhouse/hive",
     "greenhouse/bettinghero",
-    "ashby/deel"
+    "ashby/deel",
+    "greenhouse/firstprinciples",
+    "greenhouse/sfox",
+    "greenhouse/unlimitedtechnology"
   ],
   "recruitee": [
     "medmehealth",
