@@ -1763,7 +1763,8 @@
     "bestversionmedia",
     "qodea",
     "evolver",
-    "cutover"
+    "cutover",
+    "processstreet"
   ],
   "lever": [
     "binance",
@@ -3080,7 +3081,6 @@
     "5bluesoftware",
     "menlo",
     "headway",
-    "icon",
     "slate",
     "tango",
     "talkdesk",
@@ -3278,7 +3278,6 @@
     "guild",
     "envoy",
     "level-ai",
-    "creditgenie",
     "equall",
     "reap",
     "alchemy",
@@ -4084,7 +4083,9 @@
     "lever/publicgoods",
     "lever/bondbrandloyalty",
     "lever/keepsafe",
-    "lever/truelogicsoftware"
+    "lever/truelogicsoftware",
+    "ashby/icon",
+    "ashby/creditgenie"
   ],
   "recruitee": [
     "medmehealth",
