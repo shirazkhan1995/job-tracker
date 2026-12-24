@@ -1759,7 +1759,11 @@
     "arive",
     "sweetsecurity",
     "airlockdigital",
-    "interpayments"
+    "interpayments",
+    "bestversionmedia",
+    "qodea",
+    "evolver",
+    "cutover"
   ],
   "lever": [
     "binance",
@@ -2503,7 +2507,8 @@
     "agicap",
     "deliverect",
     "deepsky",
-    "visotrust"
+    "visotrust",
+    "backerkit"
   ],
   "ashby": [
     "clerk",
