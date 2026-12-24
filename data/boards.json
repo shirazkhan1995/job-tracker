@@ -2284,7 +2284,6 @@
     "pushpress",
     "scholarrock",
     "houzz",
-    "publicgoods",
     "policyme",
     "lunaphysicaltherapy",
     "pendulum",
@@ -2356,7 +2355,6 @@
     "pditechnologies",
     "trinet",
     "immuta",
-    "bondbrandloyalty",
     "thesalesfactory",
     "altaml",
     "trevipay",
@@ -2424,7 +2422,6 @@
     "nphub",
     "networkconnex",
     "proxima",
-    "keepsafe",
     "commonfuture",
     "draslovka",
     "swissborg",
@@ -2486,7 +2483,6 @@
     "wadetrim",
     "elty",
     "aethoshotels",
-    "truelogicsoftware",
     "alloy",
     "jobtwine",
     "cx2",
@@ -3343,7 +3339,8 @@
     "ciroos",
     "cocoon",
     "eleos",
-    "loft"
+    "loft",
+    "zencastr"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -4078,7 +4075,11 @@
     "greenhouse/sfox",
     "greenhouse/unlimitedtechnology",
     "workable/modash",
-    "recruitee/acadoro"
+    "recruitee/acadoro",
+    "lever/publicgoods",
+    "lever/bondbrandloyalty",
+    "lever/keepsafe",
+    "lever/truelogicsoftware"
   ],
   "recruitee": [
     "medmehealth",
