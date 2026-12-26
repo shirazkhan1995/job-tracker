@@ -3349,7 +3349,9 @@
     "loft",
     "zencastr",
     "haus",
-    "cogent-security"
+    "cogent-security",
+    "graspium",
+    "nadia-solver"
   ],
   "invalid": [
     "greenhouse/redpandadata",
