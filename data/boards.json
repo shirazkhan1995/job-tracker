@@ -1041,7 +1041,6 @@
     "phdata",
     "movableink",
     "current",
-    "goldenpetbrands",
     "zoominfo",
     "seatgeek",
     "collahealth",
@@ -1767,7 +1766,9 @@
     "processstreet",
     "pawapay",
     "zengrc",
-    "storyblocks"
+    "storyblocks",
+    "thorn",
+    "starburst"
   ],
   "lever": [
     "binance",
@@ -2512,7 +2513,9 @@
     "deliverect",
     "deepsky",
     "visotrust",
-    "backerkit"
+    "backerkit",
+    "mega",
+    "telesat"
   ],
   "ashby": [
     "clerk",
@@ -4092,7 +4095,8 @@
     "lever/keepsafe",
     "lever/truelogicsoftware",
     "ashby/icon",
-    "ashby/creditgenie"
+    "ashby/creditgenie",
+    "greenhouse/goldenpetbrands"
   ],
   "recruitee": [
     "medmehealth",
@@ -5516,7 +5520,8 @@
     "mytower",
     "ambaflex",
     "nordostseeautomobile",
-    "tuliptechgroupbv"
+    "tuliptechgroupbv",
+    "tbibank"
   ],
   "smartrecruiters": [
     "clerky",
