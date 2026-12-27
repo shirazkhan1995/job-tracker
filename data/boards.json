@@ -2516,7 +2516,8 @@
     "visotrust",
     "backerkit",
     "mega",
-    "telesat"
+    "telesat",
+    "labelbox"
   ],
   "ashby": [
     "clerk",
@@ -4097,7 +4098,9 @@
     "lever/truelogicsoftware",
     "ashby/icon",
     "ashby/creditgenie",
-    "greenhouse/goldenpetbrands"
+    "greenhouse/goldenpetbrands",
+    "recruitee/polaroid",
+    "recruitee/wusthof"
   ],
   "recruitee": [
     "medmehealth",
@@ -4523,7 +4526,6 @@
     "picard",
     "pladisfrance",
     "pmpg",
-    "polaroid",
     "pragmaticcoders",
     "prenosis",
     "priestley",
@@ -4716,7 +4718,6 @@
     "woonzorgnederland",
     "wordbank",
     "wtt",
-    "wusthof",
     "xalution",
     "xfive",
     "xite",
