@@ -201,7 +201,6 @@
     "smartsheet",
     "axios",
     "themotleyfool",
-    "enterpret",
     "aclu",
     "ledgy",
     "shield",
@@ -2623,7 +2622,6 @@
     "notable",
     "coram-ai",
     "xdof",
-    "unto-labs",
     "parallel",
     "axle-careers",
     "sift",
@@ -4101,7 +4099,9 @@
     "recruitee/wusthof",
     "lever/kraken123",
     "lever/rewtechnology",
-    "lever/gate"
+    "lever/gate",
+    "greenhouse/enterpret",
+    "ashby/unto-labs"
   ],
   "recruitee": [
     "medmehealth",
