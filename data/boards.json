@@ -1789,7 +1789,6 @@
     "apolloresearch",
     "ridezum",
     "atomcomputing",
-    "kraken123",
     "skysafe",
     "straighterline",
     "project-healthy-minds",
@@ -2120,7 +2119,6 @@
     "meetingtomorrow",
     "vesync",
     "aeva",
-    "rewtechnology",
     "bounteous",
     "tala",
     "appsamurai",
@@ -2171,7 +2169,6 @@
     "merlinlabs",
     "reviverx",
     "patchmypc",
-    "gate",
     "skio",
     "loadsmart",
     "swordhealth",
@@ -2517,7 +2514,8 @@
     "backerkit",
     "mega",
     "telesat",
-    "labelbox"
+    "labelbox",
+    "mindtickle"
   ],
   "ashby": [
     "clerk",
@@ -4100,7 +4098,10 @@
     "ashby/creditgenie",
     "greenhouse/goldenpetbrands",
     "recruitee/polaroid",
-    "recruitee/wusthof"
+    "recruitee/wusthof",
+    "lever/kraken123",
+    "lever/rewtechnology",
+    "lever/gate"
   ],
   "recruitee": [
     "medmehealth",
