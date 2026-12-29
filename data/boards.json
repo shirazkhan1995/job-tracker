@@ -2144,7 +2144,6 @@
     "bluesight",
     "alltrails",
     "influ2",
-    "commonlit",
     "portcast",
     "koalahealth",
     "ifeel",
@@ -2514,7 +2513,8 @@
     "mega",
     "telesat",
     "labelbox",
-    "mindtickle"
+    "mindtickle",
+    "humanityprotocol"
   ],
   "ashby": [
     "clerk",
@@ -4101,7 +4101,8 @@
     "lever/rewtechnology",
     "lever/gate",
     "greenhouse/enterpret",
-    "ashby/unto-labs"
+    "ashby/unto-labs",
+    "lever/commonlit"
   ],
   "recruitee": [
     "medmehealth",
