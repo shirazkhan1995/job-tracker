@@ -1769,7 +1769,8 @@
     "vec",
     "evernest",
     "selffinancial",
-    "dynetherapeutics"
+    "dynetherapeutics",
+    "multiquip"
   ],
   "lever": [
     "binance",
@@ -4106,7 +4107,8 @@
     "greenhouse/ardentmc",
     "greenhouse/treasuryprime",
     "ashby/magicpatterns",
-    "ashby/scrollmark"
+    "ashby/scrollmark",
+    "recruitee/avencell"
   ],
   "recruitee": [
     "medmehealth",
@@ -5446,7 +5448,6 @@
     "amsta",
     "apolloventures",
     "avedo",
-    "avencell",
     "baeckereiburger",
     "bakkersteamservicesbv",
     "bartimeus",
