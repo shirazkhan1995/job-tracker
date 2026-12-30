@@ -769,7 +769,6 @@
     "workwize",
     "celigo",
     "doximity",
-    "venturatravel",
     "bishopfox",
     "guidepoint",
     "fastly",
@@ -1167,7 +1166,6 @@
     "emoneyadvisor",
     "axuall",
     "unanet",
-    "relationalai",
     "botauto",
     "automox",
     "hazelvalleyhomes",
@@ -1771,7 +1769,9 @@
     "selffinancial",
     "dynetherapeutics",
     "multiquip",
-    "singlestore"
+    "singlestore",
+    "lendzfinancial",
+    "robinhood"
   ],
   "lever": [
     "binance",
@@ -4110,7 +4110,10 @@
     "recruitee/avencell",
     "lever/metawealth",
     "lever/slangai",
-    "lever/biodigital"
+    "lever/biodigital",
+    "greenhouse/venturatravel",
+    "greenhouse/relationalai",
+    "recruitee/augmedit"
   ],
   "recruitee": [
     "medmehealth",
@@ -4845,7 +4848,6 @@
     "arsipa",
     "astonjet",
     "atosborne",
-    "augmedit",
     "autohaushermann",
     "avenircollective",
     "baobabinsurancegmbh",
@@ -5532,7 +5534,8 @@
     "ambaflex",
     "nordostseeautomobile",
     "tuliptechgroupbv",
-    "tbibank"
+    "tbibank",
+    "freiheitmedia"
   ],
   "smartrecruiters": [
     "clerky",
