@@ -1770,7 +1770,8 @@
     "evernest",
     "selffinancial",
     "dynetherapeutics",
-    "multiquip"
+    "multiquip",
+    "singlestore"
   ],
   "lever": [
     "binance",
@@ -1991,7 +1992,6 @@
     "refed",
     "bluecatnetworks",
     "coalfire",
-    "metawealth",
     "arootah",
     "dnb",
     "convergentresearch",
@@ -2029,7 +2029,6 @@
     "sakon",
     "kinsta",
     "offchainlabs",
-    "slangai",
     "digitalfish",
     "swiftconnect",
     "remedyproductstudio",
@@ -2128,7 +2127,6 @@
     "brooksrunning",
     "placemakr",
     "megaport",
-    "biodigital",
     "pyka",
     "immutable",
     "apcoholdings",
@@ -2516,7 +2514,8 @@
     "telesat",
     "labelbox",
     "mindtickle",
-    "humanityprotocol"
+    "humanityprotocol",
+    "evernest"
   ],
   "ashby": [
     "clerk",
@@ -4108,7 +4107,10 @@
     "greenhouse/treasuryprime",
     "ashby/magicpatterns",
     "ashby/scrollmark",
-    "recruitee/avencell"
+    "recruitee/avencell",
+    "lever/metawealth",
+    "lever/slangai",
+    "lever/biodigital"
   ],
   "recruitee": [
     "medmehealth",
