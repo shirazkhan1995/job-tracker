@@ -231,7 +231,6 @@
     "oshihealth",
     "knowbe4",
     "srsacquiom",
-    "rdstation",
     "guidepointsecurity",
     "rithum",
     "makeawishamerica",
@@ -248,7 +247,6 @@
     "remote",
     "offerup",
     "talkspace",
-    "bouldercare",
     "neuraflash",
     "name",
     "givewell",
@@ -307,7 +305,6 @@
     "radar",
     "kalshi",
     "latent",
-    "onyx",
     "momentic",
     "axiom",
     "recall",
@@ -871,7 +868,6 @@
     "houserx",
     "shopmy",
     "taskrabbit",
-    "affirmedrxpbc",
     "nonprofitfinancefund",
     "dv01",
     "concentric",
@@ -2516,7 +2512,8 @@
     "mindtickle",
     "humanityprotocol",
     "evernest",
-    "payabli"
+    "payabli",
+    "greatergoodhealth"
   ],
   "ashby": [
     "clerk",
@@ -3183,7 +3180,6 @@
     "proxima",
     "irestore",
     "fuser",
-    "langfuse",
     "voyant-photonics",
     "clark",
     "zus-health",
@@ -3352,7 +3348,8 @@
     "haus",
     "cogent-security",
     "graspium",
-    "nadia-solver"
+    "nadia-solver",
+    "hupo"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -4114,7 +4111,12 @@
     "lever/biodigital",
     "greenhouse/venturatravel",
     "greenhouse/relationalai",
-    "recruitee/augmedit"
+    "recruitee/augmedit",
+    "greenhouse/rdstation",
+    "greenhouse/bouldercare",
+    "greenhouse/onyx",
+    "greenhouse/affirmedrxpbc",
+    "ashby/langfuse"
   ],
   "recruitee": [
     "medmehealth",
