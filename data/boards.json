@@ -303,7 +303,6 @@
     "bold",
     "launchdarkly",
     "radar",
-    "kalshi",
     "latent",
     "momentic",
     "axiom",
@@ -1362,7 +1361,6 @@
     "reallygreatreading",
     "conquer",
     "genedx",
-    "orium",
     "manifest",
     "oliveragency",
     "external",
@@ -1768,7 +1766,8 @@
     "singlestore",
     "lendzfinancial",
     "robinhood",
-    "blastpoint"
+    "blastpoint",
+    "ocadogroup"
   ],
   "lever": [
     "binance",
@@ -4122,7 +4121,9 @@
     "ashby/flowtel",
     "ashby/kirin",
     "recruitee/firstlady",
-    "lever/plexus"
+    "lever/plexus",
+    "greenhouse/kalshi",
+    "greenhouse/orium"
   ],
   "recruitee": [
     "medmehealth",
