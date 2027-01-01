@@ -1767,7 +1767,8 @@
     "multiquip",
     "singlestore",
     "lendzfinancial",
-    "robinhood"
+    "robinhood",
+    "blastpoint"
   ],
   "lever": [
     "binance",
@@ -2073,7 +2074,6 @@
     "numeris",
     "jetbrains",
     "bioagilytix",
-    "plexus",
     "muttdata",
     "altarum",
     "farfetch",
@@ -3347,7 +3347,10 @@
     "cogent-security",
     "graspium",
     "nadia-solver",
-    "hupo"
+    "hupo",
+    "nabihealth",
+    "classavo",
+    "magicspoon"
   ],
   "invalid": [
     "greenhouse/redpandadata",
@@ -4118,7 +4121,8 @@
     "recruitee/layerscaleadvisory",
     "ashby/flowtel",
     "ashby/kirin",
-    "recruitee/firstlady"
+    "recruitee/firstlady",
+    "lever/plexus"
   ],
   "recruitee": [
     "medmehealth",
