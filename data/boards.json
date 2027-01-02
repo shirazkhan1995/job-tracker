@@ -556,7 +556,6 @@
     "specterops",
     "invivyd",
     "commonthreadcollective",
-    "inflect",
     "herselfhealth",
     "sidecarhealth",
     "twochairs",
@@ -1643,7 +1642,6 @@
     "qualtrics",
     "onapsis",
     "farmsanctuary",
-    "terrabis",
     "appomni",
     "copilotiq",
     "pieinsurance",
@@ -1769,7 +1767,9 @@
     "blastpoint",
     "ocadogroup",
     "fay",
-    "yesenergy"
+    "yesenergy",
+    "numerix",
+    "hudsonglobalscholars"
   ],
   "lever": [
     "binance",
@@ -4127,7 +4127,9 @@
     "greenhouse/kalshi",
     "greenhouse/orium",
     "recruitee/gemeenteachtkarspelen",
-    "recruitee/realitygames"
+    "recruitee/realitygames",
+    "greenhouse/inflect",
+    "greenhouse/terrabis"
   ],
   "recruitee": [
     "medmehealth",
