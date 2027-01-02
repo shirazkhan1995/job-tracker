@@ -1,7 +1,7 @@
-# Job Tracker Report — 2027-01-01
+# Job Tracker Report — 2027-01-02
 
 > Filter: (playwright OR puppeteer OR cypress OR webdriverio OR webdriver.io OR wdio) AND (javascript OR typescript) · remote only · all open postings
-> Scanned: 131400 jobs from 5001 sources (4996 ATS boards polled, 89 newly discovered)
+> Scanned: 130766 jobs from 5001 sources (4996 ATS boards polled, 58 newly discovered)
 
 ## 💼 New remote matches (0)
 
@@ -10,6 +10,6 @@ _No new matches today._
 ## ⚠️ Source errors (198 total)
 
 - bamboohr: Unexpected token '<', "<!DOCTYPE "... is not valid JSON — 31 boards (e.g. 2050partners, 7digital, 383project); will retry next run
-- greenhouse: HTTP 429 — 120 boards (e.g. apexcompanies, broadsign, atiadvisory); will retry next run
+- greenhouse: HTTP 429 — 120 boards (e.g. welbehealth, colabsoftware, datacor); will retry next run
 - workable: HTTP 429 — 43 boards (e.g. acumentechnology, acumentechnology, acumentechnology); will retry next run
 - recruitee: HTTP 403 — 4 boards (e.g. epicdata, tensquaregames, airsave); will retry next run
